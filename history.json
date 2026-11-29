@@ -877,5 +877,12 @@
   "source": "Hire purchase",
   "year": "19th century",
   "country": "United Kingdom"
+ },
+ {
+  "ts": "2026-11-29T04:53+00:00",
+  "topic": "currency history",
+  "source": "Deutsche Mark",
+  "year": 1948,
+  "country": "Germany"
  }
 ]
