@@ -884,5 +884,12 @@
   "source": "Deutsche Mark",
   "year": 1948,
   "country": "Germany"
+ },
+ {
+  "ts": "2026-11-30T04:53+00:00",
+  "topic": "Window tax",
+  "source": "Window tax",
+  "year": 1696,
+  "country": "England and Wales"
  }
 ]
