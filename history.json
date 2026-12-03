@@ -905,5 +905,12 @@
   "source": "Pawnbroker",
   "year": "1338",
   "country": "England"
+ },
+ {
+  "ts": "2026-12-03T04:55+00:00",
+  "topic": "Erie Canal",
+  "source": "Erie Canal",
+  "year": "1825",
+  "country": "United States"
  }
 ]
