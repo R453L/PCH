@@ -947,5 +947,12 @@
   "source": "Premium Bond",
   "year": 1956,
   "country": "United Kingdom"
+ },
+ {
+  "ts": "2026-12-09T04:58+00:00",
+  "topic": "banking history",
+  "source": "Second Bank of the United States",
+  "year": 1816,
+  "country": "United States"
  }
 ]
