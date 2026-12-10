@@ -954,5 +954,12 @@
   "source": "Second Bank of the United States",
   "year": 1816,
   "country": "United States"
+ },
+ {
+  "ts": "2026-12-10T04:59+00:00",
+  "topic": "Pullman Company",
+  "source": "Pullman Company",
+  "year": "1944",
+  "country": "United States"
  }
 ]
