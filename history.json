@@ -968,5 +968,12 @@
   "source": "Penny Black",
   "year": 1840,
   "country": "United Kingdom"
+ },
+ {
+  "ts": "2026-12-12T04:59+00:00",
+  "topic": "Rentenmark currency",
+  "source": "Rentenmark",
+  "year": "1923",
+  "country": "Germany"
  }
 ]
