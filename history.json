@@ -975,5 +975,12 @@
   "source": "Rentenmark",
   "year": "1923",
   "country": "Germany"
+ },
+ {
+  "ts": "2026-12-13T04:53+00:00",
+  "topic": "supermarket history",
+  "source": "Supermarket",
+  "year": 1940,
+  "country": "United States"
  }
 ]
