@@ -982,5 +982,12 @@
   "source": "Supermarket",
   "year": 1940,
   "country": "United States"
+ },
+ {
+  "ts": "2026-12-14T05:00+00:00",
+  "topic": "Dutch East India Company",
+  "source": "Dutch East India Company",
+  "year": "1602 to 1796",
+  "country": "Netherlands"
  }
 ]
