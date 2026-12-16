@@ -996,5 +996,12 @@
   "source": "Poll tax",
   "year": "1920",
   "country": "Ceylon"
+ },
+ {
+  "ts": "2026-12-16T04:53+00:00",
+  "topic": "American Express Travelers Cheque",
+  "source": "American Express",
+  "year": 1891,
+  "country": "United States"
  }
 ]
