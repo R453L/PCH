@@ -1003,5 +1003,12 @@
   "source": "American Express",
   "year": 1891,
   "country": "United States"
+ },
+ {
+  "ts": "2026-12-17T04:53+00:00",
+  "topic": "Au Bon Marché department store growth in Paris",
+  "source": "Department store",
+  "year": 1879,
+  "country": "France"
  }
 ]
