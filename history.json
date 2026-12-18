@@ -1010,5 +1010,12 @@
   "source": "Department store",
   "year": 1879,
   "country": "France"
+ },
+ {
+  "ts": "2026-12-18T04:55+00:00",
+  "topic": "Gold Standard Act",
+  "source": "Gold Standard Act",
+  "year": "1900",
+  "country": "United States"
  }
 ]
