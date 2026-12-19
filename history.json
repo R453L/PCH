@@ -1017,5 +1017,12 @@
   "source": "Gold Standard Act",
   "year": "1900",
   "country": "United States"
+ },
+ {
+  "ts": "2026-12-19T04:54+00:00",
+  "topic": "Panic of 1837",
+  "source": "Panic of 1837",
+  "year": 1837,
+  "country": "United States"
  }
 ]
