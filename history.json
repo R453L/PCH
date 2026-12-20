@@ -1024,5 +1024,12 @@
   "source": "Panic of 1837",
   "year": 1837,
   "country": "United States"
+ },
+ {
+  "ts": "2026-12-20T04:55+00:00",
+  "topic": "Latin Monetary Union",
+  "source": "Latin Monetary Union",
+  "year": "1926",
+  "country": "Europe"
  }
 ]
