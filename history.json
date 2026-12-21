@@ -1031,5 +1031,12 @@
   "source": "Latin Monetary Union",
   "year": "1926",
   "country": "Europe"
+ },
+ {
+  "ts": "2026-12-21T04:55+00:00",
+  "topic": "Reserve Bank of India",
+  "source": "Reserve Bank of India",
+  "year": 1947,
+  "country": "India"
  }
 ]
