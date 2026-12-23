@@ -1045,5 +1045,12 @@
   "source": "Banknote",
   "year": 1696,
   "country": "United Kingdom"
+ },
+ {
+  "ts": "2026-12-23T04:54+00:00",
+  "topic": "Macy's",
+  "source": "Macy's",
+  "year": "1858",
+  "country": "United States"
  }
 ]
