@@ -1066,5 +1066,12 @@
   "source": "Credit union",
   "year": "1901",
   "country": "Canada"
+ },
+ {
+  "ts": "2026-12-26T05:07+00:00",
+  "topic": "Bank reserves collapse during Panic of 1873",
+  "source": "Panic of 1873",
+  "year": 1873,
+  "country": "United States"
  }
 ]
