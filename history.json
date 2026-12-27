@@ -1073,5 +1073,12 @@
   "source": "Panic of 1873",
   "year": 1873,
   "country": "United States"
+ },
+ {
+  "ts": "2026-12-27T05:06+00:00",
+  "topic": "Royal Canadian Mint penny production end",
+  "source": "Royal Canadian Mint",
+  "year": 2012,
+  "country": "Canada"
  }
 ]
