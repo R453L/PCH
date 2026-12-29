@@ -1080,5 +1080,12 @@
   "source": "Royal Canadian Mint",
   "year": 2012,
   "country": "Canada"
+ },
+ {
+  "ts": "2026-12-29T05:06+00:00",
+  "topic": "Bimetallism",
+  "source": "Bimetallism",
+  "year": "1803",
+  "country": "France"
  }
 ]
