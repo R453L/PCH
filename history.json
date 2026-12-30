@@ -1087,5 +1087,12 @@
   "source": "Bimetallism",
   "year": "1803",
   "country": "France"
+ },
+ {
+  "ts": "2026-12-30T05:07+00:00",
+  "topic": "Federal Reserve Act",
+  "source": "Federal Reserve Act",
+  "year": 1913,
+  "country": "United States"
  }
 ]
